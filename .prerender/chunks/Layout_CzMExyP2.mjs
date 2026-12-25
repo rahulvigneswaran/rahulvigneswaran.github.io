@@ -93,7 +93,7 @@ const Icons = {
 const DATA = {
   name: "Rahul Vigneswaran",
   url: "https://rahulvigneswaran.github.io",
-  description: "Research Fellow at Microsoft Research.",
+  description: "Research Fellow at Microsoft Research | LLM Post-Training, Reinforcement Learning, and Agent Evaluation.",
   ogImage: "/og_image.png",
   navbar: [
     { href: "/", icon: House, label: "Home" }
@@ -125,7 +125,7 @@ const DATA = {
         navbar: false
       },
       CV: {
-        name: "CV",
+        name: "CV (Dec 2026)",
         url: "/Resume__2025_.pdf",
         icon: Icons.cv,
         navbar: true

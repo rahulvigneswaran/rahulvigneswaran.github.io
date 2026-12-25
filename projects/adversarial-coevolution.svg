@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="t d">
-  <title id="t">Promptinator 3000 prompt and dataset co-evolution</title>
-  <desc id="d">The prompt generator revises a final prompt. The data generator creates edge-case reasons and final data, which feed the next iteration. The system cuts the workflow from 55 business days to 2.6, a 21 times efficiency gain.</desc>
+  <title id="t">Prompt and dataset co-evolution</title>
+  <desc id="d">A conceptual workflow where prompt generation and synthetic dataset generation feed the next iteration.</desc>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
     .flow{fill:none;stroke-dasharray:6 8;animation:dash 2.4s linear infinite}
@@ -15,7 +15,7 @@
   <g transform="translate(32 33) scale(0.92)">
     <path d="M0 112H800M0 365H800" stroke="#d5d0c5"/>
     <text x="38" y="46" fill="#555a55" font-size="20" letter-spacing="1">AMAZON · ITERATIVE PROMPT + DATA</text>
-    <text x="38" y="91" fill="#202421" font-size="36" font-weight="700" letter-spacing="-1">PROMPTINATOR 3000</text>
+    <text x="38" y="91" fill="#202421" font-size="36" font-weight="700" letter-spacing="-1">PROMPT &amp; DATA GENERATION</text>
 
     <rect class="pg" x="44" y="153" width="320" height="168" rx="12" fill="#f6e8e4" stroke="#c65c42" stroke-width="2"/>
     <rect class="dg" x="436" y="153" width="320" height="168" rx="12" fill="#e5edef" stroke="#39768a" stroke-width="2"/>
@@ -37,6 +37,6 @@
     <text x="400" y="337" text-anchor="middle" fill="#2d6275" font-size="13">DATA</text>
 
     <text x="38" y="414" fill="#73766f" font-size="19">ITERATION t → t+1</text>
-    <text x="762" y="414" text-anchor="end" fill="#202421" font-size="23" font-weight="700">21× FASTER</text>
+    <text x="762" y="414" text-anchor="end" fill="#202421" font-size="23" font-weight="700">ITERATIVE</text>
   </g>
 </svg>

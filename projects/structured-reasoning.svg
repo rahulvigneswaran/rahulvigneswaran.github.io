@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="t d">
-  <title id="t">RAILS five-step reasoning and IRIS prompt refinement</title>
-  <desc id="d">RAILS structures agent reasoning as Context Understanding, Request Analysis, Action Planning, Validation, and Response Generation. Simple tasks can use steps one, two, and five; complex tasks can use all five. IRIS analyzes successful and failed traces to refine the instructions.</desc>
+  <title id="t">Structured reasoning and feedback</title>
+  <desc id="d">A conceptual agent reasoning workflow with context, planning, validation, response, and feedback.</desc>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
     .route{fill:none;stroke-dasharray:6 9;animation:dash 3s linear infinite}
@@ -13,8 +13,8 @@
   <rect width="800" height="480" fill="#f2f0e9"/>
   <g transform="translate(32 33) scale(0.92)">
     <path d="M0 112H800M0 365H800" stroke="#d5d0c5"/>
-    <text x="38" y="46" fill="#555a55" font-size="20" letter-spacing="1">AMAZON · RAILS</text>
-    <text x="38" y="91" fill="#202421" font-size="33" font-weight="700" letter-spacing="-1">REASONING ALONG INTENDED LINES</text>
+    <text x="38" y="46" fill="#555a55" font-size="20" letter-spacing="1">AMAZON · STRUCTURED REASONING</text>
+    <text x="38" y="91" fill="#202421" font-size="33" font-weight="700" letter-spacing="-1">STRUCTURING AGENT REASONING</text>
 
     <path class="route" d="M104 216H696" stroke="#39768a" stroke-width="4"/>
     <g text-anchor="middle">
@@ -30,10 +30,10 @@
     <text x="498" y="294" fill="#303632" font-size="17">COMPLEX: ALL 5</text>
 
     <path d="M52 328H748" stroke="#d5d0c5" stroke-width="2"/>
-    <text x="52" y="353" fill="#2d6275" font-size="16" font-weight="700">IRIS</text>
-    <text x="142" y="353" fill="#555a55" font-size="16">SUCCESS + FAILURE TRACES → ANALYZE → UPDATE PROMPT</text>
+    <text x="52" y="353" fill="#2d6275" font-size="16" font-weight="700">FEEDBACK</text>
+    <text x="170" y="353" fill="#555a55" font-size="16">SUCCESS + FAILURE TRACES → ANALYZE → UPDATE PROMPT</text>
 
     <text x="38" y="414" fill="#73766f" font-size="19">STRUCTURED AGENT ORCHESTRATION</text>
-    <text x="762" y="414" text-anchor="end" fill="#202421" font-size="23" font-weight="700">+2-4% SUCCESS</text>
+    <text x="762" y="414" text-anchor="end" fill="#202421" font-size="23" font-weight="700">TOOL USE</text>
   </g>
 </svg>
